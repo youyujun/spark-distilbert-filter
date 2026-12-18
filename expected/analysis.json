@@ -1,0 +1,182 @@
+{
+  "domain_bootstrap_draws": 1000,
+  "seed": 42,
+  "ap_95_percentile_intervals": {
+    "line_uniqueness": [
+      0.07582645406055591,
+      0.0925671349488244
+    ],
+    "structural_lr": [
+      0.1191187198279143,
+      0.16164159357748256
+    ],
+    "xgboost": [
+      0.09889272321039591,
+      0.12865048220879652
+    ],
+    "tfidf_lr": [
+      0.5042599008783859,
+      0.5996662893942524
+    ],
+    "distilbert_lr": [
+      0.6174449181323537,
+      0.7035274376847435
+    ],
+    "distilbert_minus_tfidf": [
+      0.06654412180186661,
+      0.15245610253632919
+    ]
+  },
+  "budget_results": [
+    {
+      "model": "line_uniqueness",
+      "budget_fraction": 0.1,
+      "pages": 498,
+      "budget_tokens": 389249,
+      "used_tokens": 389050,
+      "unused_tokens": 199,
+      "positive_token_share": 0.10390181210641306,
+      "domains": 490
+    },
+    {
+      "model": "line_uniqueness",
+      "budget_fraction": 0.25,
+      "pages": 1338,
+      "budget_tokens": 973123,
+      "used_tokens": 972497,
+      "unused_tokens": 626,
+      "positive_token_share": 0.10884660826717203,
+      "domains": 1284
+    },
+    {
+      "model": "line_uniqueness",
+      "budget_fraction": 0.5,
+      "pages": 2639,
+      "budget_tokens": 1946246,
+      "used_tokens": 1946182,
+      "unused_tokens": 64,
+      "positive_token_share": 0.11146747837560927,
+      "domains": 2479
+    },
+    {
+      "model": "structural_lr",
+      "budget_fraction": 0.1,
+      "pages": 53,
+      "budget_tokens": 389249,
+      "used_tokens": 387672,
+      "unused_tokens": 1577,
+      "positive_token_share": 0.18044893621411914,
+      "domains": 53
+    },
+    {
+      "model": "structural_lr",
+      "budget_fraction": 0.25,
+      "pages": 258,
+      "budget_tokens": 973123,
+      "used_tokens": 972154,
+      "unused_tokens": 969,
+      "positive_token_share": 0.15683420528023337,
+      "domains": 252
+    },
+    {
+      "model": "structural_lr",
+      "budget_fraction": 0.5,
+      "pages": 900,
+      "budget_tokens": 1946246,
+      "used_tokens": 1946124,
+      "unused_tokens": 122,
+      "positive_token_share": 0.1579143980548002,
+      "domains": 872
+    },
+    {
+      "model": "xgboost",
+      "budget_fraction": 0.1,
+      "pages": 231,
+      "budget_tokens": 389249,
+      "used_tokens": 387952,
+      "unused_tokens": 1297,
+      "positive_token_share": 0.14636089000701116,
+      "domains": 227
+    },
+    {
+      "model": "xgboost",
+      "budget_fraction": 0.25,
+      "pages": 695,
+      "budget_tokens": 973123,
+      "used_tokens": 971679,
+      "unused_tokens": 1444,
+      "positive_token_share": 0.1352854183325975,
+      "domains": 678
+    },
+    {
+      "model": "xgboost",
+      "budget_fraction": 0.5,
+      "pages": 1630,
+      "budget_tokens": 1946246,
+      "used_tokens": 1945920,
+      "unused_tokens": 326,
+      "positive_token_share": 0.1268536219371814,
+      "domains": 1568
+    },
+    {
+      "model": "tfidf_lr",
+      "budget_fraction": 0.1,
+      "pages": 190,
+      "budget_tokens": 389249,
+      "used_tokens": 387060,
+      "unused_tokens": 2189,
+      "positive_token_share": 0.5494264455123237,
+      "domains": 185
+    },
+    {
+      "model": "tfidf_lr",
+      "budget_fraction": 0.25,
+      "pages": 731,
+      "budget_tokens": 973123,
+      "used_tokens": 971867,
+      "unused_tokens": 1256,
+      "positive_token_share": 0.39375655310860436,
+      "domains": 688
+    },
+    {
+      "model": "tfidf_lr",
+      "budget_fraction": 0.5,
+      "pages": 1913,
+      "budget_tokens": 1946246,
+      "used_tokens": 1944263,
+      "unused_tokens": 1983,
+      "positive_token_share": 0.237639660889499,
+      "domains": 1777
+    },
+    {
+      "model": "distilbert_lr",
+      "budget_fraction": 0.1,
+      "pages": 337,
+      "budget_tokens": 389249,
+      "used_tokens": 388574,
+      "unused_tokens": 675,
+      "positive_token_share": 0.6529181056890064,
+      "domains": 322
+    },
+    {
+      "model": "distilbert_lr",
+      "budget_fraction": 0.25,
+      "pages": 962,
+      "budget_tokens": 973123,
+      "used_tokens": 969218,
+      "unused_tokens": 3905,
+      "positive_token_share": 0.4229585088184495,
+      "domains": 903
+    },
+    {
+      "model": "distilbert_lr",
+      "budget_fraction": 0.5,
+      "pages": 2076,
+      "budget_tokens": 1946246,
+      "used_tokens": 1945794,
+      "unused_tokens": 452,
+      "positive_token_share": 0.23322561381112286,
+      "domains": 1924
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "cutoff": 3,
+    "removed": null,
+    "average_precision": 0.135152577813031
+  },
+  {
+    "cutoff": 3,
+    "removed": "log_length",
+    "average_precision": 0.13052568691916858
+  },
+  {
+    "cutoff": 3,
+    "removed": "line_length",
+    "average_precision": 0.13512706142955494
+  },
+  {
+    "cutoff": 3,
+    "removed": "unique_words",
+    "average_precision": 0.13589496616768737
+  },
+  {
+    "cutoff": 3,
+    "removed": "digit_ratio",
+    "average_precision": 0.1369949642255002
+  },
+  {
+    "cutoff": 3,
+    "removed": "line_unique",
+    "average_precision": 0.13499964927911218
+  },
+  {
+    "cutoff": 2,
+    "removed": null,
+    "average_precision": 0.4196409965338916
+  },
+  {
+    "cutoff": 2,
+    "removed": "log_length",
+    "average_precision": 0.4107122802391838
+  },
+  {
+    "cutoff": 2,
+    "removed": "line_length",
+    "average_precision": 0.41966804505952066
+  },
+  {
+    "cutoff": 2,
+    "removed": "unique_words",
+    "average_precision": 0.42025211886911484
+  },
+  {
+    "cutoff": 2,
+    "removed": "digit_ratio",
+    "average_precision": 0.41291635444335606
+  },
+  {
+    "cutoff": 2,
+    "removed": "line_unique",
+    "average_precision": 0.42002771505226366
+  }
+]

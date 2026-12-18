@@ -1,0 +1,24 @@
+{
+  "pandas": {
+    "peak_process_tree_rss_bytes": 1228107776,
+    "sampling_interval_s": 0.1,
+    "samples": 297,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "spark": {
+    "peak_process_tree_rss_bytes": 804143104,
+    "sampling_interval_s": 0.1,
+    "samples": 191,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

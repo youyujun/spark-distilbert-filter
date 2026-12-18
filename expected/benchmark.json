@@ -1,0 +1,642 @@
+[
+  {
+    "engine": "pandas",
+    "files": 1,
+    "seconds": 1.4274032930261455,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 1,
+    "seconds": 7.1453682470018975,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 1,
+    "seconds": 7.085638789983932,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 1,
+    "seconds": 1.3861443109926768,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 1,
+    "seconds": 1.4432911860058084,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 1,
+    "seconds": 7.518477597972378,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 1,
+    "seconds": 7.624091106001288,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 1,
+    "seconds": 1.4781518160016276,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 1,
+    "seconds": 1.4494716400513425,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 1,
+    "seconds": 7.063414487987757,
+    "rows": 58428,
+    "score_sum": 75703,
+    "characters": 208733166,
+    "bytes": 199006541,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 2,
+    "seconds": 2.485265160968993,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 2,
+    "seconds": 7.537540703022387,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 2,
+    "seconds": 7.60208021197468,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 2,
+    "seconds": 2.3397583850310184,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 2,
+    "seconds": 2.3867881430196576,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 2,
+    "seconds": 7.748345933970995,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 2,
+    "seconds": 7.502647379995324,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 2,
+    "seconds": 2.2886773589998484,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 2,
+    "seconds": 2.3347010929719545,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 2,
+    "seconds": 7.762803312973119,
+    "rows": 116856,
+    "score_sum": 151466,
+    "characters": 414720093,
+    "bytes": 396813688,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 4,
+    "seconds": 4.227210181998089,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 4,
+    "seconds": 9.13577825401444,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 4,
+    "seconds": 9.146477532980498,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 4,
+    "seconds": 4.2990879559656605,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 4,
+    "seconds": 4.218765500001609,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 4,
+    "seconds": 9.063778946991079,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 4,
+    "seconds": 9.058801928011235,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 4,
+    "seconds": 4.273773046035785,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 4,
+    "seconds": 4.282003571977839,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 4,
+    "seconds": 8.999376957013737,
+    "rows": 233712,
+    "score_sum": 302767,
+    "characters": 832349737,
+    "bytes": 794950679,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 8,
+    "seconds": 8.26049828802934,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 8,
+    "seconds": 10.497631187026855,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 0,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 8,
+    "seconds": 10.608103851962369,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 8,
+    "seconds": 8.11945585301146,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 1,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 8,
+    "seconds": 8.11770505597815,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 8,
+    "seconds": 11.54587143700337,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 2,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 8,
+    "seconds": 10.667406844964717,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 8,
+    "seconds": 8.033287356956862,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 3,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "pandas",
+    "files": 8,
+    "seconds": 7.993005255993921,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "engine": "spark",
+    "files": 8,
+    "seconds": 10.681905589997768,
+    "rows": 467424,
+    "score_sum": 606084,
+    "characters": 1665634027,
+    "bytes": 1590654012,
+    "repeat": 4,
+    "cores": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

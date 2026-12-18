@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    {
+      "model": "line_uniqueness",
+      "threshold": 0.9565217391304348,
+      "average_precision": 0.08434975917478243,
+      "precision": 0.08571428571428572,
+      "recall": 0.993006993006993,
+      "f1": 0.1578070012965364
+    },
+    {
+      "model": "structural_lr",
+      "threshold": 0.09850985769601908,
+      "average_precision": 0.13654246897380173,
+      "precision": 0.13315789473684211,
+      "recall": 0.5897435897435898,
+      "f1": 0.21726062687848863
+    },
+    {
+      "model": "xgboost",
+      "threshold": 0.08713042736053467,
+      "average_precision": 0.1121625056580802,
+      "precision": 0.11232646192679849,
+      "recall": 0.6223776223776224,
+      "f1": 0.1903064861012117
+    },
+    {
+      "model": "tfidf_lr",
+      "threshold": 0.17301034169298898,
+      "average_precision": 0.5515764307471714,
+      "precision": 0.45339652448657186,
+      "recall": 0.668997668997669,
+      "f1": 0.5404896421845574
+    },
+    {
+      "model": "distilbert_lr",
+      "threshold": 0.2595665828073388,
+      "average_precision": 0.6615396341683608,
+      "precision": 0.5133779264214047,
+      "recall": 0.7156177156177156,
+      "f1": 0.5978578383641675
+    }
+  ],
+  "wall_seconds": {
+    "line_uniqueness": 0.012514114379882812,
+    "structural_lr": 0.06192898750305176,
+    "xgboost": 0.3413424491882324,
+    "tfidf_lr": 45.732134103775024,
+    "distilbert_lr": 115.62759232521057
+  },
+  "sample_sizes": {
+    "train": 20000,
+    "validation": 5000,
+    "test": 5000
+  },
+  "seed": 42,
+  "device": "cuda:0",
+  "model_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be"
+}

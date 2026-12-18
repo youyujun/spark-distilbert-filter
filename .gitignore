@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+model/
+data/
+run_20261216*/
+spark-*/
+tld_cache/
+*.log

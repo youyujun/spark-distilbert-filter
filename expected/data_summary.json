@@ -1,0 +1,36 @@
+{
+  "input_files": 8,
+  "rejected": {
+    "empty": 0,
+    "score": 0,
+    "domain": 6,
+    "token_count": 0
+  },
+  "valid_before_duplicates": 467418,
+  "conflicting_rows_removed": 0,
+  "duplicate_rows_removed": 0,
+  "remaining": 467418,
+  "splits": {
+    "test": {
+      "pages": 70107,
+      "domains": 47762,
+      "positives": 6366,
+      "tokens": 54228529
+    },
+    "train": {
+      "pages": 325388,
+      "domains": 222646,
+      "positives": 29335,
+      "tokens": 251367856
+    },
+    "validation": {
+      "pages": 71923,
+      "domains": 47753,
+      "positives": 6443,
+      "tokens": 54977379
+    }
+  },
+  "seed": 42,
+  "python": "3.9.25 (main, Feb 25 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "platform": "Linux-5.14.0-687.el9.x86_64-x86_64-with-glibc2.34"
+}

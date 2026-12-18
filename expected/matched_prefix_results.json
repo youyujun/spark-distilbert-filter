@@ -1,0 +1,36 @@
+{
+  "label_cutoff": 3,
+  "prefix_limit_positions": 256,
+  "seed": 42,
+  "truncation": {
+    "train": {
+      "documents": 20000,
+      "truncated": 14966,
+      "truncation_fraction": 0.7483
+    },
+    "validation": {
+      "documents": 5000,
+      "truncated": 3762,
+      "truncation_fraction": 0.7524
+    },
+    "test": {
+      "documents": 5000,
+      "truncated": 3737,
+      "truncation_fraction": 0.7474
+    }
+  },
+  "matched_tfidf": {
+    "average_precision": 0.5451921715747817,
+    "threshold": 0.1823587339080301,
+    "precision": 0.43790849673202614,
+    "recall": 0.6247086247086248,
+    "f1": 0.5148895292987512
+  },
+  "distilbert_ap": 0.6615396341683608,
+  "paired_ap_difference_interval_95": [
+    0.08000338017324429,
+    0.15387426776254656
+  ],
+  "bootstrap_draws": 1000,
+  "elapsed_s": 94.79513120651245
+}
